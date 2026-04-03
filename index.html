@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bbc.css">
+    <link rel="stylesheet" href="query.css">
+    <!-- icon -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- font family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="head">
+            <div class="icon">
+                <span onclick="openMenu()" class="menuBtn">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </span>
+                <span onclick="openSearch()" id="SearchBtn" class="SearchBtn">
+                    <ion-icon name="search-outline"></ion-icon>
+                </span>
+            </div>
+
+            <div class="img_logo">
+                <img src="logo.png" alt="bbc">
+            </div>
+            <div class="btn">
+                <button class="btn1" onclick="window.location.href='register.html';" type="submit">Register</button>
+                <button class="btn2" onclick="window.location.href='login.html';" type="submit">Sign In</button>
+            </div>
+        </div>
+
+        <div class="searchbar" id="inputSearch">
+            <div class="searchInputCon">
+                <input type="text" placeholder="Click here to search . . ." class="input1">
+                <button class="btn3">Search</button>
+            </div>
+
+            <span class="close-search" onclick="closeSearch()">
+                <ion-icon class="close-search-icon" name="close-outline"></ion-icon>
+            </span>
+        </div>
+
+    </header>
+    <hr>
+
+
+
+    <div class="nav" id="mobileMenu">
+        <span onclick="closeMenu()" class="closeMenu"><ion-icon name="close-outline"></ion-icon></span>
+        <a href="#">Home</a>
+        <a href="#">News</a>
+        <a href="#">Sport</a>
+        <a href="#">Business</a>
+        <a href="#">Innovation</a>
+        <a href="#">Health</a>
+        <a href="#">Culture</a>
+        <a href="#">Art</a>
+        <a href="#">Travel</a>
+        <a href="#">Earth</a>
+        <a href="#">Audio</a>
+        <a href="#">Video</a>
+        <a href="#">Live</a>
+    </div>
+    <hr>
+    <div class="nav2">
+        <a href="#"> Israel-Gaza War</a>
+        <a href="#">War in Ukraine</a>
+        <a href="#">US & Canada</a>
+        <a href="#">UK</a>
+        <a href="#">Africa</a>
+        <a href="#">Asia</a>
+        <a href="#">Australia</a>
+        <a href="#">Europe</a>
+        <a href="#">Latin America</a>
+        <a href="#">Middle East</a>
+        <a href="#">In Pictures</a>
+        <a href="#">BBC InDepth</a>
+        <a href="#">BBC Verify</a>
+    </div>
+    <hr>
+    <section class="containerWrepper">
+
+        <div class="mycontainer">
+            <h1 class="main">NEWS</h1>
+            <div class="main_grid">
+                <div class="left_grid">
+                    <div class="left_top_grid">
+                        <div class="live_head">
+                            <h1 class="live_h"><span class="live"><ion-icon
+                                        name="radio-button-on-outline"></ion-icon>Live</span>Federal judge in Minnesota
+                                orders
+                                ICE director to appear in court</h1>
+                            <p class="live_p">The judge says ICE's violations of court orders
+                                is 'extraordinary', and
+                                threatens
+                                to hold
+                                director Todd Lyons in contempt.</p>
+                            <p style="margin-top: 20px;">17 hrs ago | World</p>
+                        </div>
+                        <div class="main_img">
+                            <!-- <img src="https://cdn.britannica.com/65/194465-050-50F2A305/Vladimir-Putin-questions-news-conference-2016.jpg"
+                                alt="feed"> -->
+                            <h1>Vladimir Putin</h1>
+                        </div>
+
+                    </div>
+                    <div class="left_buttom_grid">
+                        <div class="card">
+
+                            <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRM2U0M94kwmzWUoXvNXX7FQku4uyR5XE56VtIYC9svNXTXVBJix5AXhiWZLWGf_4cYX_yWJmBvXIGknEA"
+                                alt="Avatar">
+                            <div class="container">
+                                <h4><b>US to send ICE agents to Winter Olympics, prompting Italian anger</b></h4>
+                                <p>The US federal agency says it will not play an immigration role at February's event
+                                    in
+                                    Milan-Cortina.
+                                </p>
+                                <p style="margin-top: 20px;">17 hrs ago | World</p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="https://www.aljazeera.com/wp-content/uploads/2020/07/76edc205331e4fb0a3836c4edbd76ac0_18.jpeg?resize=770%2C513&quality=80"
+                                alt="Avatar">
+                            <div class="container">
+                                <h4><b>US to send ICE agents to Winter Olympics, prompting Italian anger</b></h4>
+                                <p>The US federal agency says it will not play an immigration role at February's event
+                                    in
+                                    Milan-Cortina.
+                                </p>
+                                <p style="margin-top: 20px;">17 hrs ago | World</p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="https://m.media-amazon.com/images/M/MV5BNDE4OTgwYzktZmZkOC00NjVkLTk3NjUtYzJhYjdjMDIxNmRiXkEyXkFqcGc@._V1_QL75_UY281_CR20,0,500,281_.jpg"
+                                alt="Avatar">
+                            <div class="container">
+                                <h4><b>US to send ICE agents to Winter Olympics, prompting Italian anger</b></h4>
+                                <p>The US federal agency says it will not play an immigration role at February's event
+                                    in
+                                    Milan-Cortina.
+                                </p>
+                                <p style="margin-top: 20px;">17 hrs ago | World</p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="https://i0.wp.com/redoyou.com.au/wp-content/uploads/2025/03/BBC-News.jpg?fit=1200%2C675&ssl=1"
+                                alt="Avatar">
+                            <div class="container">
+                                <h4><b>US to send ICE agents to Winter Olympics, prompting Italian anger</b></h4>
+                                <p>The US federal agency says it will not play an immigration role at February's event
+                                    in
+                                    Milan-Cortina.
+                                </p>
+                                <p style="margin-top: 20px;">17 hrs ago | World</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="right_grid">
+                    <div class="card">
+                        <img src="https://ichef.bbci.co.uk/images/ic/480x270/p0kwjpjf.jpg.webp" alt="Avatar">
+                        <h4 style="margin-top: 15px;"><b>US to send ICE agents to Winter Olympics, prompting Italian
+                                anger</b></h4>
+                        <p style="margin-top: 10px;">The US federal agency says it will not play an immigration role at
+                            February's event in
+                            Milan-Cortina.
+                        </p>
+                        <p style="margin-top: 20px;">17 hrs ago | World</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-body">
+                            <h4 class="card-title"><b>Firefighters battle 'emergency level'
+                                    blazes in Australia heatwave</b>
+                            </h4>
+                            <p class="card-text" style="margin-top: 10px;">Firefighters in Victoria are battling at
+                                least six major fires amid a
+                                record-breaking heatwave.</p>
+                            <p style="margin-top: 20px;">17 hrs ago | World</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-body1">
+                            <h4 class="card-title"><b>Nipah virus outbreak in India triggers Asia airport screenings</b>
+                            </h4>
+                            <p class="card-text" style="margin-top: 10px;">Airports in Thailand and Nepal have begun
+                                screening passengers from
+                                West
+                                Bengal.
+                            </p>
+                            <p style="margin-top: 20px;">17 hrs ago | World</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="under">
+                <h3>Minnesota congresswoman Ilhan Omar attacked with unknown liquid during town hall</h3>
+                <h3>Mexico president asks South Korea for more BTS concerts</h3>
+                <h3>'We all know someone who was killed' - Iran protesters tell BBC of brutal crackdown</h3>
+                <h3>Zelensky condemns deadly Russian drone strike on passenger train</h3>
+                <h3>Families sue US over deadly boat strike off Venezuela coast</h3>
+            </div>
+            <hr style="height:2px; background-color:black;">
+            <h3 class="opt1">Minneapolis shooting</h3>
+
+            <div class="grid1">
+                <div class="card">
+                    <img src="https://ichef.bbci.co.uk/news/1024/branded_news/b2bf/live/015b1530-663d-11f0-89ea-4d6f9851f623.jpg"
+                        alt="Avatar">
+                    <div class="container">
+                        <h4><b>US to send ICE agents to Winter Olympics, prompting Italian anger</b></h4>
+                        <p>The US federal agency says it will not play an immigration role at February's event
+                            in
+                            Milan-Cortina.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://ichef.bbci.co.uk/images/ic/640x360/p0jpg2vw.jpg" alt="Avatar">
+                    <div class="container">
+                        <h4><b>US to send ICE agents to Winter Olympics, prompting Italian anger</b></h4>
+                        <p>The US federal agency says it will not play an immigration role at February's event
+                            in
+                            Milan-Cortina.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://cdn.broadbandtvnews.com/wp-content/uploads/2024/03/21132656/BBC-News-Collage.jpg"
+                        alt="Avatar">
+                    <div class="container">
+                        <h4><b>US to send ICE agents to Winter Olympics, prompting Italian anger</b></h4>
+                        <p>The US federal agency says it will not play an immigration role at February's event
+                            in
+                            Milan-Cortina.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <hr style="height:2px; background-color:black; margin-top:20px">
+            <h3 class="opt1">MORE TO EXPLRE</h3>
+            <!-- main2 -->
+            <div class="main_grid">
+                <div class="left_grid">
+                    <div class="left_top_grid">
+                        <div class="live_head">
+                            <h1 class="live_h">Federal judge in Minnesota
+                                orders
+                                ICE director to appear in court</h1>
+                            <p class="live_p1">The judge says ICE's violations of court orders
+                                is 'extraordinary', and
+                                threatens
+                                to hold
+                                director Todd Lyons in contempt.</p>
+                            <p style="margin-top: 20px;">17 hrs ago | World</p>
+                        </div>
+                        <div class="main_img">
+                            <!-- <img src="https://cdn.britannica.com/65/194465-050-50F2A305/Vladimir-Putin-questions-news-conference-2016.jpg"
+                                alt="feed"> -->
+                        </div>
+                    </div>
+                    <div class="left_buttom_grid1">
+                        <div class="card">
+
+                            <img src="https://cdn.britannica.com/65/194465-050-50F2A305/Vladimir-Putin-questions-news-conference-2016.jpg"
+                                alt="Avatar">
+                            <div class="container">
+                                <h4><b>US to send ICE agents to Winter Olympics, prompting Italian anger</b></h4>
+                                <p>The US federal agency says it will not play an immigration role at February's event
+                                    in
+                                    Milan-Cortina.
+                                </p>
+                                <p style="margin-top: 20px;">17 hrs ago | World</p>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRM2U0M94kwmzWUoXvNXX7FQku4uyR5XE56VtIYC9svNXTXVBJix5AXhiWZLWGf_4cYX_yWJmBvXIGknEA"
+                                alt="Avatar">
+                            <div class="container">
+                                <h4><b>US to send ICE agents to Winter Olympics, prompting Italian anger</b></h4>
+                                <p>The US federal agency says it will not play an immigration role at February's event
+                                    in
+                                    Milan-Cortina.
+                                </p>
+                                <p style="margin-top: 20px;">17 hrs ago | World</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="right_grid1">
+                    <div class="card">
+                        <img src="https://www.livemint.com/lm-img/img/2023/08/25/1600x900/Greece-India-19_1692960265844_1692960292015.jpg"
+                            alt="Avatar">
+                        <h4 style="margin-top: 15px;"><b>US to send ICE agents to Winter Olympics, prompting Italian
+                                anger</b></h4>
+                        <p style="margin-top: 10px;">The US federal agency says it will not play an immigration role at
+                            February's event in
+                            Milan-Cortina.
+                        </p>
+                        <p style="margin-top: 20px;">17 hrs ago | World</p>
+                    </div>
+                    <div class="card">
+                        <img src="https://alandix.com/wp-content/uploads/2015/02/BBC-news-headline-13-Feb-2015-cropped.jpg"
+                            alt="Avatar">
+                        <h4 style="margin-top: 15px;"><b>US to send ICE agents to Winter Olympics, prompting Italian
+                                anger</b></h4>
+                        <p style="margin-top: 10px;">The US federal agency says it will not play an immigration role at
+                            February's event in
+                            Milan-Cortina.
+                        </p>
+                        <p style="margin-top: 20px;">17 hrs ago | World</p>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+
+        </div>
+    </section>
+    <!-- <hr style="height:2px; background-color:black; margin-top:20px; justify-content:center "> -->
+
+    <footer class="containerWrepper">
+        <div class="mycontainer">
+            <div class="bbc-footer">
+
+                <div class="logo-row">
+                    <span class="bbc-logo">B</span>
+                    <span class="bbc-logo">B</span>
+                    <span class="bbc-logo">C</span>
+                </div>
+
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Sport</a></li>
+                        <li><a href="#">Business</a></li>
+                        <li><a href="#">Innovation</a></li>
+                        <li><a href="#">Health</a></li>
+                        <li><a href="#">Culture</a></li>
+                        <li><a href="#">Arts</a></li>
+                        <li><a href="#">Travel</a></li>
+                        <li><a href="#">Earth</a></li>
+                        <li><a href="#">Audio</a></li>
+                        <li><a href="#">Video</a></li>
+                        <li><a href="#">Live</a></li>
+                        <li><a href="#">Weather</a></li>
+                        <li><a href="#">BBC Shop</a></li>
+                        <li><a href="#">BritBox</a></li>
+                    </ul>
+                </nav>
+
+                <div class="language-selector">
+                    <button>BBC in other languages <i class="fas fa-caret-down"></i></button>
+                </div>
+
+                <hr class="footer-divider">
+
+                <div class="social-row">
+                    <span class="follow-text">Follow BBC on:</span>
+                    <div class="social-icons">
+                        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
+                    </div>
+                </div>
+
+                <nav class="legal-nav">
+                    <ul>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Subscription Terms</a></li>
+                        <li><a href="#">About the BBC</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookies</a></li>
+                        <li><a href="#">Accessibility Help</a></li>
+                        <li><a href="#">Contact the BBC</a></li>
+                        <li><a href="#">Advertise with us</a></li>
+                        <li><a href="#">Do not share or sell my info</a></li>
+                        <li><a href="#">BBC.com Help & FAQs</a></li>
+                        <li><a href="#">Content Index</a></li>
+                    </ul>
+                </nav>
+
+                <p class="copyright">
+                    Copyright 2026 BBC. All rights reserved. The BBC is not responsible for the content of external
+                    sites.
+                    <b><a href="#">Read about our approach to external linking.</a></b>
+                </p>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+<script src="bcc.js"></script>
+
+</html>
